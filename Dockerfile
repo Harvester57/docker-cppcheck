@@ -1,8 +1,8 @@
 FROM dhi.io/debian-base:trixie-debian13-dev@sha256:c0157ccf600227f3f7dd2e58136f4b924f32292773284d13496913ca43fd3258
 
 LABEL org.opencontainers.image.authors="Florian Stosse <florian.stosse@gmail.com>"
-LABEL org.opencontainers.image.created="2026-04-03"
-LABEL org.opencontainers.image.description="CppCheck v2.22.0, built using Docker Hardened Debian image"
+LABEL org.opencontainers.image.created="2026-012-12"
+LABEL org.opencontainers.image.description="CppCheck v2.23.0, built using Docker Hardened Debian image"
 LABEL org.opencontainers.image.licenses="MIT license"
 
 ARG DEBIAN_FRONTEND=noninteractive
